@@ -1,0 +1,25 @@
+:root{
+  --bg:#103925;
+  --panel:#174b37;
+  --light:rgba(255,255,255,0.06);
+  --accent:#2f8b5f;
+  --text:#dfeee3;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Arial}
+body{background:linear-gradient(135deg,var(--bg),#0e3a2f);display:flex;align-items:center;justify-content:center}
+.page{width:360px}
+.calculator{width:260px;background:linear-gradient(180deg,var(--panel),#153f32);border-radius:18px;padding:22px;box-shadow:inset 6px 6px 12px rgba(0,0,0,0.6),inset -6px -6px 12px rgba(255,255,255,0.02),6px 10px 30px rgba(0,0,0,0.6)}
+.display{height:56px;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(0,0,0,0.08));border-radius:12px;padding:10px 16px;color:var(--text);font-size:28px;text-align:right;display:flex;align-items:center;justify-content:flex-end;margin-bottom:14px;box-shadow:inset 4px 4px 6px rgba(0,0,0,0.5),inset -4px -4px 6px rgba(255,255,255,0.025)}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.key{border:0;padding:14px 0;border-radius:50%;background:linear-gradient(180deg,var(--panel),#12372b);color:var(--text);font-size:14px;cursor:pointer;box-shadow:6px 6px 12px rgba(0,0,0,0.6),-6px -6px 12px rgba(255,255,255,0.03),inset 2px 2px 4px rgba(0,0,0,0.4);transition:transform .08s ease,box-shadow .08s ease}
+.key:active{transform:translateY(2px);box-shadow:3px 3px 6px rgba(0,0,0,0.6),-3px -3px 6px rgba(255,255,255,0.02)}
+.circle{height:50px}
+.op{background:linear-gradient(180deg,#2b6b4f,#1f5f42)}
+.eq{background:linear-gradient(180deg,#3b7b58,#2f6f4b)}
+.ab{background:linear-gradient(180deg,#2b6b4f,#1f5f42)}
+.clear-row{margin-top:12px}
+#clear{width:100%;padding:12px;border-radius:12px;background:linear-gradient(180deg,#213f33,#163226);color:var(--text);border:0;box-shadow:inset 4px 4px 8px rgba(0,0,0,0.5),inset -4px -4px 8px rgba(255,255,255,0.02);cursor:pointer}
+.note-row{margin-top:12px}
+.note{width:100%;padding:10px;border-radius:12px;background:linear-gradient(180deg,#0f3b30,#093024);text-align:center;color:var(--text);font-size:13px;box-shadow:6px 8px 18px rgba(0,0,0,0.6),inset 2px 2px 6px rgba(0,0,0,0.4)}
+@media (max-width:420px){.page{transform:scale(.9)}}

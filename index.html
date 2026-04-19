@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Neumorphic Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="calculator">
+      <div class="display" id="display">0</div>
+
+      <div class="pad">
+        <button class="key circle" data-key="7">7</button>
+        <button class="key circle" data-key="8">8</button>
+        <button class="key circle" data-key="9">9</button>
+        <button class="key circle op" data-op="+">+</button>
+
+        <button class="key circle" data-key="4">4</button>
+        <button class="key circle" data-key="5">5</button>
+        <button class="key circle" data-key="6">6</button>
+        <button class="key circle op" data-op="-">−</button>
+
+        <button class="key circle" data-key="1">1</button>
+        <button class="key circle" data-key="2">2</button>
+        <button class="key circle" data-key="3">3</button>
+        <button class="key circle op" data-op="*">×</button>
+
+        <button class="key circle ab" data-key="A">A</button>
+        <button class="key circle ab" data-key="B">B</button>
+        <button class="key circle op" data-op="/">÷</button>
+        <button class="key circle eq" id="equals">=</button>
+      </div>
+
+      <div class="clear-row">
+        <button id="clear">Clear</button>
+      </div>
+
+      <div class="note-row">
+        <div class="note" id="note">Press A or B</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
